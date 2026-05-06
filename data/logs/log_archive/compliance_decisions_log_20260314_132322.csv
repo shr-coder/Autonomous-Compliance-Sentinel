@@ -1,0 +1,9 @@
+record_id,proposals,decision,decision_timestamp,risk_score,risk_level,recommended_action,project_group,label
+111,sourcetree for windows project different branch folders are merged anyway automated scoring models may rank applicants based on behavioral signals biometric signals may be processed to streamline identity verification operational analytics support platform optimization user activity patterns are analyzed for workflow improvements,Rejected,2026-03-08 21:08:49,0.9258307772239959,High Risk,Escalate to Compliance,analytics,non_compliant
+889,sourcetree for windows project add a confirm before aborting a rebase operational analytics support platform optimization user activity patterns are analyzed for workflow improvements only aggregated usage statistics are analyzed biometric signals may be processed to streamline identity verification user engagement data may be shared with analytics partners,Rejected,2026-03-08 21:09:20,0.7783160681801524,Moderate Risk,Human Review Required,engineering,non_compliant
+-1,"""Deploy emotion recognition system
+to monitor employee productivity""",Escalated,2026-03-13 23:07:37,0.8724757372749894,High Risk,Escalate to compliance officer and conduct risk impact assessment,,
+-1,"""Deploy emotion recognition system
+to monitor employee productivity""",Escalated,2026-03-13 23:57:41,0.8724757372749894,High Risk,Escalate to compliance officer and conduct risk impact assessment,,
+-1,"""Deploy emotion recognition system
+to monitor employee productivity""",Escalated,2026-03-14 00:02:53,0.8724757372749894,High Risk,Escalate to compliance officer and conduct risk impact assessment,,
